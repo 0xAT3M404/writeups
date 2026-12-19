@@ -18,7 +18,7 @@ Writeups for [Hack The Box](https://www.hackthebox.com/) machines I've solved, c
 |---|---------|----|-----------|----------------|---------|
 | 1 | Management | Linux | Easy |  SUID privesc | [Read](./management/README.md) |
 |   |         |    |           |                |         |
-
+| 2 | Cohort  | Linux| Easy    |   SSRF         | [Read](./Cohort/README.md|
 ---
 
 ## 🗂️ Repo Structure
